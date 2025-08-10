@@ -1,0 +1,75 @@
+.webui-info {
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.webui-info h4 {
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.webui-info p {
+    margin: 5px 0;
+    color: #34495e;
+}
+
+.webui-info code {
+    background-color: #ecf0f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+}
+
+.feature {
+    background-color: #3498db;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    margin: 2px;
+    display: inline-block;
+}
+
+.model-info {
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.model-info h4 {
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.model-info p {
+    margin: 5px 0;
+    color: #34495e;
+}
+
+.model-info ul {
+    margin: 5px 0;
+    padding-left: 20px;
+}
+
+.model-info li {
+    margin: 3px 0;
+    color: #34495e;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .webui-info, .model-info {
+        padding: 10px;
+    }
+    
+    .feature {
+        font-size: 0.7em;
+        padding: 1px 6px;
+    }
+}

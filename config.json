@@ -1,0 +1,30 @@
+{
+  "environment": {
+    "platform": "auto-detect",
+    "base_path": "/content/LSDAI-Cloud-Native",
+    "log_level": "normal"
+  },
+  "webui": {
+    "selected": "forge",
+    "launch_args": "--xformers",
+    "auto_shutdown": true,
+    "timeout": 3600
+  },
+  "models": {
+    "selected_sd15": [],
+    "selected_sdxl": [],
+    "text_input": "",
+    "auto_download": true,
+    "validate_integrity": true
+  },
+  "downloads": {
+    "max_concurrent": 3,
+    "retry_attempts": 3,
+    "timeout": 300
+  },
+  "ui": {
+    "theme": "light",
+    "show_progress": true,
+    "auto_save": true
+  }
+}
